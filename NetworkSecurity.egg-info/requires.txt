@@ -1,0 +1,14 @@
+python-dotenv
+pandas
+numpy
+scikit-learn
+matplotlib
+pymongo
+certifi
+dill
+mlflow
+dagshub
+pyaml
+fastapi
+uvicorn
+python-multipart
